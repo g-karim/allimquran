@@ -11,6 +11,7 @@
 <script src="/assets/allimquran/js/account-storage-ui.js?v=4"></script>
 <script src="/assets/allimquran/js/account-journal-ui.js?v=1"></script>
 <script src="/assets/allimquran/js/recitation-core.js?v=2"></script>
+<script src="/assets/allimquran/js/tafsir-search.js?v=1"></script>
 <script src="/assets/allimquran/js/recitation-consent.js?v=1"></script>
 <link rel="stylesheet" href="/assets/allimquran/css/recitation-consent.css?v=1">
 <link rel="icon" href="/assets/allimquran/media/allim-brand-icon.png?v=81" type="image/png"><link rel="apple-touch-icon" href="/assets/allimquran/media/allim-brand-icon.png?v=81"><div class="allim-web-root" data-allim-release="81-fawaid-scholars"><a class="skip-link" href="#main-content" data-i18n="skip">К содержанию</a>
@@ -815,6 +816,29 @@
               <label><span class="sr-only" data-i18n="selectAyah">Выберите аят</span><select id="tafsir-ayah-select" aria-label="Выберите аят" data-i18n-aria="selectAyah"></select></label>
             </div>
           </div>
+
+          <section id="tafsir-search" class="tafsir-search"></section>
+
+          <section class="tafsir-original" aria-labelledby="tafsir-original-title">
+            <div class="tafsir-original-heading">
+              <div><span class="kicker">Quranpedia · أضواء البيان</span><h3 id="tafsir-original-title" data-i18n="tafsirOriginalTitle">Арабский оригинал в приложении</h3><p id="tafsir-original-author"></p></div>
+              <a id="tafsir-original-link" target="_blank" rel="noopener noreferrer" href="https://quranpedia.net/book/308" data-i18n="tafsirOpenSource">Открыть источник</a>
+            </div>
+            <p class="tafsir-original-note" data-i18n="tafsirOriginalNote">Оригинальный текст по выгрузке Quranpedia. Сохранены привязки источника: отдельная запись есть не для каждого аята. В режиме суры доступны все её материалы в этой версии, включая приложения в расположении источника.</p>
+            <div class="tafsir-original-controls">
+              <label><span data-i18n="tafsirReadScope">Читать</span><select id="tafsir-original-scope"><option value="ayah" data-i18n="tafsirScopeAyah">Выбранный аят</option><option value="surah" data-i18n="tafsirScopeSurah">Суру частями</option></select></label>
+              <div id="tafsir-original-pages" hidden>
+                <button type="button" id="tafsir-original-prev" data-i18n="tafsirPreviousPart">Предыдущая часть</button>
+                <strong id="tafsir-original-range" dir="ltr"></strong>
+                <button type="button" id="tafsir-original-next" data-i18n="tafsirNextPart">Следующая часть</button>
+              </div>
+              <button type="button" id="tafsir-original-retry" data-i18n="tafsirReload">Обновить текст</button>
+            </div>
+            <p class="tafsir-original-status" id="tafsir-original-status" role="status" aria-live="polite"></p>
+            <button type="button" id="tafsir-original-read-surah" data-i18n="tafsirReadSurah" hidden>Читать материалы суры</button>
+            <div id="tafsir-original-text" role="region" aria-labelledby="tafsir-original-title" tabindex="0"></div>
+            <small id="tafsir-original-version"></small>
+          </section>
 
           <div class="tafsir-layout">
             <article class="tafsir-reading-card">
