@@ -1,0 +1,16 @@
+.uthaymin-reader { margin: 20px 0; padding: clamp(18px, 3vw, 30px); border: 1px solid var(--border, #dce5df); border-radius: 20px; background: var(--surface, #fff); color: var(--ink, #173b2b); min-width: 0; }
+.uthaymin-reader h3 { margin: 0 0 8px; font-size: clamp(21px, 2.4vw, 28px); }
+.uthaymin-reader p { line-height: 1.65; }
+.uthaymin-reader .uthaymin-meta { font-size: 13px; color: var(--muted, #52675b); }
+.uthaymin-controls, .uthaymin-nav, .uthaymin-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0; }
+.uthaymin-controls label { display: grid; gap: 6px; flex: 1 1 135px; min-width: 0; }
+.uthaymin-reader select, .uthaymin-reader button { min-height: 44px; border: 1px solid var(--border, #ccdacf); border-radius: 12px; padding: 9px 12px; font: inherit; background: var(--surface, #fff); color: inherit; }
+.uthaymin-reader select { width: 100%; max-width: 100%; }
+.uthaymin-reader button { cursor: pointer; }
+.uthaymin-reader button:disabled { opacity: .5; cursor: default; }
+.uthaymin-reader :is(button, select, a, [tabindex]):focus-visible { outline: 3px solid #388362; outline-offset: 3px; }
+.uthaymin-reader a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.uthaymin-content { max-height: 68vh; overflow-y: auto; overflow-wrap: anywhere; scrollbar-gutter: stable; overscroll-behavior: contain; }
+.uthaymin-content article + article { border-top: 1px solid var(--border, #dce5df); margin-top: 22px; padding-top: 16px; }
+.uthaymin-reader .uthaymin-arabic { font-family: "Amiri", "Noto Naskh Arabic", serif; font-size: 23px; line-height: 2; white-space: pre-wrap; text-align: start; }
+.uthaymin-reader [hidden] { display: none !important; }

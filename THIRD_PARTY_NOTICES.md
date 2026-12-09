@@ -28,3 +28,11 @@ third-party content, recordings, brand marks or model weights.
 
 Frappe, LMS, FastAPI, Transformers, Torch and other dependencies retain their
 respective licenses. Dependencies are installed separately, not vendored.
+
+- **Ibn Uthaymin tafsir**: the partial Arabic collection under
+  `allimquran/public/data/ibn-uthaymin/` comes from
+  [Quranpedia book 27804](https://quranpedia.net/book/27804), export version
+  **2026-08-10**. Its supplied license, attribution and checksums are retained
+  in `manifest.json`; see the dataset README for provenance and limitations.
+  These contemporary texts remain the property of their authors/publishers and
+  are not relicensed under the application's MIT license.

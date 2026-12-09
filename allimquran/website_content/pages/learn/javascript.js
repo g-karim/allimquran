@@ -2751,6 +2751,11 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
 
   function renderTafsir() {
     if (!document.getElementById("tafsir-reference") || !currentSurah || !currentVerse) return;
+    if (window.AllimUthaymin) window.AllimUthaymin.mount({
+      element: document.getElementById("uthaymin-reader"), language: state.language,
+      surah: Number(currentSurah.id), ayah: Number(currentVerse.ayah),
+      isVisible: function () { return document.getElementById("view-tafsir").classList.contains("is-active"); }
+    });
     populateTafsirSelectors();
     var reference = getVerseKey(currentSurah, currentVerse);
     var entry = getTafsirEntry(currentSurah, currentVerse);
